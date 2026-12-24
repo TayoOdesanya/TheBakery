@@ -1,0 +1,13 @@
+# Optional controlled pre-production configuration. Local automated tests retain
+# the built-in captured inbox. Merge this configuration block only when testing SMTP.
+# Supply these env values to the Supabase CLI process (not only to Next.js).
+# Hosted Supabase Auth needs the equivalent custom SMTP settings in its dashboard;
+# setting application environment variables alone does not configure hosted Auth.
+[auth.email.smtp]
+enabled = true
+host = "env(SMTP_HOST)"
+port = 587
+user = "env(SMTP_USER)"
+pass = "env(SMTP_PASSWORD)"
+admin_email = "env(SMTP_SENDER_EMAIL)"
+sender_name = "env(SMTP_SENDER_NAME)"

@@ -1,5 +1,16 @@
 node_modules/
 .env
+.env.*
+!.env.example
+.next/
+out/
+coverage/
+test-results/
+playwright-report/
+*.tsbuildinfo
+supabase/.temp/
+supabase/.branches/
+.local/
 .DS_Store
 
 # Build output
